@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>R. Yarnisha — Build Log</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Progress rail -->
+<nav class="rail" aria-label="Section progress">
+  <div class="rail-track"><div class="rail-fill" id="railFill"></div></div>
+  <ul class="rail-dots">
+    <li><a href="#intro" class="rail-dot active" data-index="0" aria-label="Intro"></a></li>
+    <li><a href="#about" class="rail-dot" data-index="1" aria-label="About"></a></li>
+    <li><a href="#skills" class="rail-dot" data-index="2" aria-label="Skills"></a></li>
+    <li><a href="#education" class="rail-dot" data-index="3" aria-label="Education"></a></li>
+    <li><a href="#projects" class="rail-dot" data-index="4" aria-label="Projects"></a></li>
+    <li><a href="#contact" class="rail-dot" data-index="5" aria-label="Contact"></a></li>
+  </ul>
+</nav>
+
+<!-- Top bar -->
+<header class="topbar">
+  <span class="logo">RY<span class="logo-dot">.</span></span>
+  <button class="switch" id="themeSwitch" type="button" aria-pressed="false" aria-label="Toggle light mode">
+    <span class="switch-track">
+      <span class="switch-knob"></span>
+    </span>
+    <span class="switch-label" id="switchLabel">lights off</span>
+  </button>
+</header>
+
+<main>
+
+  <!-- 01 INTRO -->
+  <section class="panel intro" id="intro">
+    <div class="panel-inner intro-grid">
+      <div class="intro-text">
+        <span class="tag">log entry — 01</span>
+        <h1 class="hero-line">
+          <span id="typedName"></span><span class="caret" aria-hidden="true">|</span>
+        </h1>
+        <p class="hero-role">Web Development Student</p>
+        <p class="hero-sub">Building one page, one bug, one console.log at a time.</p>
+        <a href="#about" class="scroll-cue" aria-label="Scroll to about section">
+          <span>scroll</span>
+          <svg width="14" height="20" viewBox="0 0 14 20" fill="none"><path d="M7 1V19M7 19L1 13M7 19L13 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+      <div class="intro-photo" id="introPhoto">
+        <div class="photo-frame">
+          <img src="photo.jpg" alt="Portrait of R. Yarnisha" class="photo-img">
+          <span class="photo-corner">01</span>
+        </div>
+      </div>
+    </div>
+    <div class="big-numeral" aria-hidden="true">01</div>
+  </section>
+
+  <!-- 02 ABOUT -->
+  <section class="panel" id="about">
+    <div class="panel-inner reveal">
+      <span class="tag">log entry — 02</span>
+      <h2 class="panel-title">About</h2>
+      <p class="lead">
+        I'm a B.E./B.Tech student who fell for the moment a browser turns
+        markup into something you can click. I build with HTML and CSS, and
+        I'm working through JavaScript one project at a time.
+      </p>
+      <p class="lead lead-quiet">
+        I like learning in public — breaking things, reading the error,
+        fixing it, then writing down what I learned for next time.
+      </p>
+    </div>
+    <div class="big-numeral" aria-hidden="true">02</div>
+  </section>
+
+  <!-- 03 SKILLS -->
+  <section class="panel" id="skills">
+    <div class="panel-inner reveal">
+      <span class="tag">log entry — 03</span>
+      <h2 class="panel-title">Skills</h2>
+      <div class="skill-list">
+        <div class="skill-item">
+          <div class="skill-row">
+            <span class="skill-name">HTML</span>
+            <span class="skill-status done">shipped</span>
+          </div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-fill="95"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-row">
+            <span class="skill-name">CSS</span>
+            <span class="skill-status done">shipped</span>
+          </div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-fill="88"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-row">
+            <span class="skill-name">JavaScript</span>
+            <span class="skill-status progress">in progress</span>
+          </div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-fill="42"></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="big-numeral" aria-hidden="true">03</div>
+  </section>
+
+  <!-- 04 EDUCATION -->
+  <section class="panel" id="education">
+    <div class="panel-inner reveal">
+      <span class="tag">log entry — 04</span>
+      <h2 class="panel-title">Education</h2>
+      <div class="edu-card">
+        <p class="edu-school">Avinashilingam Institute for Home Science and Higher Education for Women</p>
+        <p class="edu-programme">B.E. / B.Tech Student</p>
+        <div class="cgpa-row">
+          <div class="cgpa-ring" data-value="7.49" data-max="10">
+            <svg viewBox="0 0 120 120" class="cgpa-svg">
+              <circle cx="60" cy="60" r="52" class="cgpa-track-circle"/>
+              <circle cx="60" cy="60" r="52" class="cgpa-fill-circle" id="cgpaCircle"/>
+            </svg>
+            <span class="cgpa-number" id="cgpaNumber">0.00</span>
+          </div>
+          <div class="cgpa-meta">
+            <span class="cgpa-label">CGPA</span>
+            <span class="cgpa-value-text">7.49 <span class="cgpa-max-text">/ 10.00</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="big-numeral" aria-hidden="true">04</div>
+  </section>
+
+  <!-- 05 PROJECTS -->
+  <section class="panel" id="projects">
+    <div class="panel-inner reveal">
+      <span class="tag">log entry — 05</span>
+      <h2 class="panel-title">Projects</h2>
+      <article class="project-card">
+        <div class="project-head">
+          <span class="project-pulse"></span>
+          <h3 class="project-name">Personal Portfolio Website</h3>
+        </div>
+        <p class="project-desc">
+          This site — an interactive build log written by hand in HTML, CSS
+          and JavaScript, made to show the foundation of front-end skills in
+          motion rather than on a static page.
+        </p>
+        <div class="project-tags">
+          <span class="ptag">HTML5</span>
+          <span class="ptag">CSS3</span>
+          <span class="ptag">JavaScript</span>
+          <span class="ptag">Responsive</span>
+        </div>
+      </article>
+      <p class="next-note">→ next commit: a JavaScript-powered project, in progress.</p>
+    </div>
+    <div class="big-numeral" aria-hidden="true">05</div>
+  </section>
+
+  <!-- 06 CONTACT -->
+  <section class="panel contact" id="contact">
+    <div class="panel-inner reveal">
+      <span class="tag">log entry — 06</span>
+      <h2 class="panel-title">Get in touch</h2>
+      <p class="lead">Open to opportunities, feedback, and good conversations about web dev.</p>
+      <a class="email-link" href="mailto:rajkumaryarnisha@gmail.com">
+        rajkumaryarnisha@gmail.com
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 9H14M14 9L9.5 4.5M14 9L9.5 13.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <button class="copy-btn" id="copyBtn" type="button">copy email</button>
+      <p class="copy-confirm" id="copyConfirm" role="status" aria-live="polite"></p>
+    </div>
+    <footer class="footer">
+      <span>© <span id="year"></span> R. Yarnisha</span>
+      <span>built with HTML · CSS · JS</span>
+    </footer>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
